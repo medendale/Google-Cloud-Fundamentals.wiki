@@ -1,5 +1,5 @@
 Welcome to the Google-Cloud-Fundamentals wiki!
-# ## What Is Cloud Computing
+## What Is Cloud Computing
 
 The US National Institute of Standards and Technology created a definition It has 5 equally important traits:
 
